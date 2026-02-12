@@ -1,0 +1,7 @@
+{
+  "name": "MediSnap AI",
+  "description": "Multilingual AI-powered app to identify and get verified information about medicines, foods, and consumer products via image scan or text search.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
